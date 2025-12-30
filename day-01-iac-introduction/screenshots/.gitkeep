@@ -1,0 +1,17 @@
+# Screenshots Directory
+
+Add screenshots here to enhance documentation:
+
+- Terraform installation steps
+- AWS Console screenshots
+- Terraform command outputs
+- Architecture diagrams
+- VS Code setup
+- Terminal commands
+
+Naming convention: `day01_[description]_[number].png`
+
+Examples:
+- day01_terraform_install_01.png
+- day01_aws_console_ec2_02.png
+- day01_vscode_setup_03.png
